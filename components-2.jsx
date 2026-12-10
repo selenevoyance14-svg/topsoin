@@ -178,7 +178,7 @@ function Collections() {
               <div style={{position:'absolute', bottom:0, left:0, right:0, padding:18, color:'#fff'}}>
                 <div className="serif" style={{fontSize:28, lineHeight:1, marginBottom:6}}>{c.label}</div>
                 <div style={{fontSize:12, opacity:.78, marginBottom:10}}>{c.fr}</div>
-                <div className="mono" style={{fontSize:10, letterSpacing:'.12em', opacity:.6}}>{c.count} produits →</div>
+                <div className="mono" style={{fontSize:10, letterSpacing:'.12em', opacity:.6}}>{window.PRODUCTS.filter(p => p.cat === c.id).length} produits →</div>
               </div>
             </div>
           </a>
@@ -192,6 +192,9 @@ function Collections() {
 // Les liens renvoient vers des guides détaillés plutôt que directement vers une vente.
 function GiftGuide() {
   const guides = [
+    {image:'/assets/journal/soins-massage.webp',alt:'Illustration de soins capillaires',title:'Un soin capillaire à choisir',text:'Lait sans rinçage : vérifier la dose, le geste et le format.',href:'/journal/lait-capillaire-sans-rincage-dose.html'},
+    {image:'/assets/journal/cadeau-couple.webp',alt:'Illustration de coffrets cadeaux',title:'Comparer les coffrets roses',text:'Des formats et des finis différents, au-delà de la couleur de la boîte.',href:'/journal/coffret-rose-nacre-ou-classique.html'},
+    {image:'/assets/journal/soins-massage.webp',alt:'Illustration de soins pour le quotidien',title:'Préparer un duo de rasage',text:'Mousse et baume après-rasage : deux étapes à distinguer.',href:'/journal/mousse-rasage-baume-apres-rasage.html'},
     {
       image:'/assets/journal/cadeau-couple.webp', alt:'Illustration de cadeaux pour un couple',
       title:'Noël sans deviner leurs goûts',
@@ -433,7 +436,7 @@ function ProductGrid({ favs, onFav }) {
     <section id="produits" style={{maxWidth:1360, margin:'0 auto', padding:'80px 32px 24px', scrollMarginTop:'80px'}}>
       <div style={{display:'flex', alignItems:'flex-end', justifyContent:'space-between', marginBottom:32, flexWrap:'wrap', gap:24}}>
         <div>
-          <div className="smallcaps" style={{color:'var(--accent)', marginBottom:10}}>● Sélection Léa · sur Amazon</div>
+          <div className="smallcaps" style={{color:'var(--accent)', marginBottom:10}}>● Sélection Léa · marques et marchands</div>
           <h2 className="serif" style={{fontSize:'clamp(40px,5vw,72px)', margin:0, color:'var(--ink)'}}>
             Choisies <em style={{fontStyle:'italic'}}>une à une.</em>
           </h2>
@@ -459,7 +462,7 @@ function ProductGrid({ favs, onFav }) {
             <span className="smallcaps" style={{color:'var(--muted)'}}>Catégorie</span>
             <select value={active} onChange={e => setActive(e.target.value)} style={filterStyle}>
               <option value="all">Toutes les catégories</option>
-              {window.COLLECTIONS.map(c => <option key={c.id} value={c.id}>{c.label} ({c.count})</option>)}
+              {window.COLLECTIONS.map(c => <option key={c.id} value={c.id}>{c.label} ({window.PRODUCTS.filter(p => p.cat === c.id).length})</option>)}
             </select>
           </label>
           <label style={{display:'grid', gap:7}}>
