@@ -1,11 +1,11 @@
 // data.jsx — Maison Léa: Amazon affiliate edition (généré automatiquement)
-const AMAZON_DATA_UPDATED_AT = "2026-12-24T11:30:18.146Z";
+const AMAZON_DATA_UPDATED_AT = "2026-12-25T11:33:32.669Z";
 const COLLECTIONS = [
   { id:'lingerie',   label:'Lingerie',          fr:'Soutiens-gorge, culottes, bodies', count: 28 },
   { id:'nuit',       label:'Nuit & loungewear', fr:'Nuisettes, peignoirs, kimonos',     count: 28 },
   { id:'sensualite', label:'Sensualité',        fr:'Accessoires intimes & jeux',         count: 11, adult:true },
-  { id:'erotisme',   label:'Érotisme',          fr:'Lecture, jeux coquins, fantaisies',  count: 10, adult:true },
-  { id:'soins',      label:'Soins intimes',     fr:'Lubrifiants, huiles, bougies',       count: 18 },
+  { id:'erotisme',   label:'Érotisme',          fr:'Lecture, jeux coquins, fantaisies',  count: 11, adult:true },
+  { id:'soins',      label:'Soins intimes',     fr:'Lubrifiants, huiles, bougies',       count: 19 },
   { id:'cadeaux',    label:'Coffrets',          fr:'Édition limitée, idées cadeaux',    count: 23 },
 ];
 
@@ -26,7 +26,7 @@ const PRODUCTS = [
     "asin": "2846285985",
     "image": "https://m.media-amazon.com/images/I/41t7EOUl2KL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/2846285985?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -45,7 +45,7 @@ const PRODUCTS = [
     "asin": "B0CH38ZZ6F",
     "image": "https://m.media-amazon.com/images/I/41M83PaHP8L._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0CH38ZZ6F?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -64,7 +64,7 @@ const PRODUCTS = [
     "asin": "B0B91TGPST",
     "image": "https://m.media-amazon.com/images/I/31Zso8fyR9L._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0B91TGPST?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -72,7 +72,7 @@ const PRODUCTS = [
     "cat": "soins",
     "name": "Huile de Massage Professionnelle pour le Corps + Distributeur GRATUIT. Format économique. LE MASSAGE QUE VOUS ",
     "sub": "Sélection Léa",
-    "price": "25,77 €",
+    "price": "25,50 €",
     "was": "",
     "off": "",
     "rating": 0,
@@ -83,7 +83,7 @@ const PRODUCTS = [
     "asin": "B0B2KBHHK8",
     "image": "https://m.media-amazon.com/images/I/41ITVHKNfqL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0B2KBHHK8?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -102,7 +102,7 @@ const PRODUCTS = [
     "asin": "B07XDD2QMB",
     "image": "https://m.media-amazon.com/images/I/41xSRKphCTL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B07XDD2QMB?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -121,7 +121,7 @@ const PRODUCTS = [
     "asin": "B07P7L8P39",
     "image": "https://m.media-amazon.com/images/I/51zYPcnS1fL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B07P7L8P39?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -140,7 +140,7 @@ const PRODUCTS = [
     "asin": "B0FQJ2D4NB",
     "image": "https://m.media-amazon.com/images/I/41hnZjljq-L._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0FQJ2D4NB?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -159,7 +159,7 @@ const PRODUCTS = [
     "asin": "B0D639M5VM",
     "image": "https://m.media-amazon.com/images/I/41gsZONCyUL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0D639M5VM?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -178,7 +178,7 @@ const PRODUCTS = [
     "asin": "B09JCGKMYZ",
     "image": "https://m.media-amazon.com/images/I/31qPl-DPZeL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B09JCGKMYZ?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -197,7 +197,7 @@ const PRODUCTS = [
     "asin": "B0F3JKZKBK",
     "image": "https://m.media-amazon.com/images/I/41ZBwvEWJ6L._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0F3JKZKBK?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:15.813Z",
+    "checkedAt": "2026-12-25T11:33:30.873Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -216,7 +216,7 @@ const PRODUCTS = [
     "asin": "B0FMJTHKJZ",
     "image": "https://m.media-amazon.com/images/I/41slS7WdTlL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0FMJTHKJZ?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -235,7 +235,7 @@ const PRODUCTS = [
     "asin": "B075L6TBZ5",
     "image": "https://m.media-amazon.com/images/I/51+RwbAOLpL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B075L6TBZ5?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -254,7 +254,7 @@ const PRODUCTS = [
     "asin": "B0FZTKRX29",
     "image": "https://m.media-amazon.com/images/I/41Xhfhg+alL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0FZTKRX29?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -273,7 +273,7 @@ const PRODUCTS = [
     "asin": "B07CPTGV2X",
     "image": "https://m.media-amazon.com/images/I/41AClDkY6gL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B07CPTGV2X?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -292,7 +292,7 @@ const PRODUCTS = [
     "asin": "B0D1TGVJZT",
     "image": "https://m.media-amazon.com/images/I/31VS9SnlxnL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0D1TGVJZT?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -311,7 +311,7 @@ const PRODUCTS = [
     "asin": "B0BRT2T99X",
     "image": "https://m.media-amazon.com/images/I/41TWYH2QwYL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0BRT2T99X?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -330,7 +330,7 @@ const PRODUCTS = [
     "asin": "B09M4SSJWG",
     "image": "https://m.media-amazon.com/images/I/41hdxK+97gL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B09M4SSJWG?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -349,7 +349,7 @@ const PRODUCTS = [
     "asin": "B09LHZHTNH",
     "image": "https://m.media-amazon.com/images/I/51I3c2To9hL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B09LHZHTNH?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -357,7 +357,7 @@ const PRODUCTS = [
     "cat": "cadeaux",
     "name": "Accentra Coffret de bain OLIVE SPA 150 g sels avec panier jonc de mer",
     "sub": "Sélection Léa",
-    "price": "16,24 €",
+    "price": "16,59 €",
     "was": "",
     "off": "",
     "rating": 0,
@@ -368,7 +368,7 @@ const PRODUCTS = [
     "asin": "B099JZ9L9Y",
     "image": "https://m.media-amazon.com/images/I/51wWYhn7MAS._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B099JZ9L9Y?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -387,7 +387,7 @@ const PRODUCTS = [
     "asin": "B0FC2XF77M",
     "image": "https://m.media-amazon.com/images/I/41KnerniCrL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0FC2XF77M?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.221Z",
+    "checkedAt": "2026-12-25T11:33:31.234Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -406,7 +406,7 @@ const PRODUCTS = [
     "asin": "B0DNF2NBT6",
     "image": "https://m.media-amazon.com/images/I/31Csny9ayzL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0DNF2NBT6?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -425,7 +425,7 @@ const PRODUCTS = [
     "asin": "B09C8CWKCH",
     "image": "https://m.media-amazon.com/images/I/416VLuOdEAL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B09C8CWKCH?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -444,7 +444,7 @@ const PRODUCTS = [
     "asin": "B0CZ8JZHHQ",
     "image": "https://m.media-amazon.com/images/I/41HaPAZ8tuL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0CZ8JZHHQ?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -463,7 +463,7 @@ const PRODUCTS = [
     "asin": "B0CST1HWFJ",
     "image": "https://m.media-amazon.com/images/I/41yzsipc-rL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0CST1HWFJ?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -482,7 +482,7 @@ const PRODUCTS = [
     "asin": "B0B145GD9J",
     "image": "https://m.media-amazon.com/images/I/511xM9sXzAL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0B145GD9J?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -501,7 +501,7 @@ const PRODUCTS = [
     "asin": "B082VVXMP3",
     "image": "https://m.media-amazon.com/images/I/31+TwVYfQRL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B082VVXMP3?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -520,7 +520,7 @@ const PRODUCTS = [
     "asin": "B01M0WUCCB",
     "image": "https://m.media-amazon.com/images/I/31dniDl839L._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B01M0WUCCB?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -539,7 +539,7 @@ const PRODUCTS = [
     "asin": "B0BJ8GTXFP",
     "image": "https://m.media-amazon.com/images/I/41nKEdKbkFL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0BJ8GTXFP?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -558,7 +558,7 @@ const PRODUCTS = [
     "asin": "B0DBHMJ97F",
     "image": "https://m.media-amazon.com/images/I/31Y3MI6QWUL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0DBHMJ97F?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -577,7 +577,7 @@ const PRODUCTS = [
     "asin": "B0DBHL6KDV",
     "image": "https://m.media-amazon.com/images/I/319xBOvsTkL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0DBHL6KDV?tag=lebrunnathali-21",
-    "checkedAt": "2026-12-24T11:30:16.682Z",
+    "checkedAt": "2026-12-25T11:33:31.672Z",
     "addedAt": "2026-10-14"
   },
   {
@@ -598,7 +598,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0DCBCXBL1?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Coussinets amovibles · Vérifier le maintien au mouvement",
-    "checkedAt": "2026-12-24T11:30:17.094Z"
+    "checkedAt": "2026-12-25T11:33:32.006Z"
   },
   {
     "id": 32,
@@ -618,7 +618,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B07VBRC3DP?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Coussinets amovibles · Comparer la bande sous poitrine",
-    "checkedAt": "2026-12-24T11:30:17.094Z"
+    "checkedAt": "2026-12-25T11:33:32.006Z"
   },
   {
     "id": 33,
@@ -638,7 +638,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B075L8N33Y?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Blanc, noir et beige · Vérifier la taille de la variante",
-    "checkedAt": "2026-12-24T11:30:17.094Z"
+    "checkedAt": "2026-12-25T11:33:32.006Z"
   },
   {
     "id": 34,
@@ -658,7 +658,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B06X6DYF82?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Avec armatures · Bonnets rembourrés",
-    "checkedAt": "2026-12-24T11:30:17.094Z"
+    "checkedAt": "2026-12-25T11:33:32.006Z"
   },
   {
     "id": 35,
@@ -678,7 +678,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B071P2JDXJ?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Avec armatures · Renforts en tulle",
-    "checkedAt": "2026-12-24T11:30:17.094Z"
+    "checkedAt": "2026-12-25T11:33:32.006Z"
   },
   {
     "id": 36,
@@ -698,7 +698,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B08XGQ9G69?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Rose et noir, 115E · Vérifier le système de tailles",
-    "checkedAt": "2026-12-24T11:30:17.094Z"
+    "checkedAt": "2026-12-25T11:33:32.006Z"
   },
   {
     "id": 37,
@@ -718,7 +718,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0BVBKCQZV?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Ensemble deux pièces · Vérifier la composition",
-    "checkedAt": "2026-12-24T11:30:17.094Z"
+    "checkedAt": "2026-12-25T11:33:32.006Z"
   },
   {
     "id": 38,
@@ -758,7 +758,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0C58PGVLJ?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Bleu canard, XL · Vérifier les mesures du pantalon",
-    "checkedAt": "2026-12-24T11:30:17.094Z"
+    "checkedAt": "2026-12-25T11:33:32.006Z"
   },
   {
     "id": 40,
@@ -778,7 +778,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B07F9V7ZZH?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Manches courtes · Vérifier la composition et le tableau des tailles",
-    "checkedAt": "2026-12-24T11:30:17.094Z"
+    "checkedAt": "2026-12-25T11:33:32.006Z"
   },
   {
     "id": 41,
@@ -798,7 +798,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B09CH1V7YD?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Violet, M · Vérifier longueur et fermeture",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.361Z"
   },
   {
     "id": 42,
@@ -818,7 +818,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0B5TYQFMV?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Taille unique · Vérifier les mesures et l’entretien",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.361Z"
   },
   {
     "id": 43,
@@ -838,7 +838,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B07FMHN31T?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Noir, S · Vérifier la composition exacte",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.361Z"
   },
   {
     "id": 44,
@@ -858,7 +858,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0D53LVGKV?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Col en V · Vérifier la longueur de la variante",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.361Z"
   },
   {
     "id": 45,
@@ -878,7 +878,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B075D9RWPP?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Version neutre · Lire la liste d’ingrédients et la notice",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.362Z"
   },
   {
     "id": 46,
@@ -898,7 +898,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B09M7J3CQW?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Soin corporel parfumé · Vérifier la formule",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.362Z"
   },
   {
     "id": 47,
@@ -918,7 +918,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0746PVGGW?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Vérifier les prestations duo dans la région choisie",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.362Z"
   },
   {
     "id": 48,
@@ -938,7 +938,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0744JBW67?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Vérifier les accès et les soins inclus chez le partenaire",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.362Z"
   },
   {
     "id": 49,
@@ -958,7 +958,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0748GK317?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Activité au choix · Comparer les options locales",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.362Z"
   },
   {
     "id": 50,
@@ -978,7 +978,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0BBS1711L?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Une à deux personnes selon la prestation",
-    "checkedAt": "2026-12-24T11:30:17.490Z"
+    "checkedAt": "2026-12-25T11:33:32.362Z"
   },
   {
     "id": 51,
@@ -998,7 +998,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B09HRJY6SB?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Vérifier les parfums et les contenances",
-    "checkedAt": "2026-12-24T11:30:18.146Z"
+    "checkedAt": "2026-12-25T11:33:32.669Z"
   },
   {
     "id": 52,
@@ -1018,7 +1018,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0CBNJ2SDY?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Vérifier le ton du jeu et lire des cartes d’exemple",
-    "checkedAt": "2026-12-24T11:30:18.146Z"
+    "checkedAt": "2026-12-25T11:33:32.669Z"
   },
   {
     "id": 53,
@@ -1038,7 +1038,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0FFPG8LL9?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "Cartes de questions · Vérifier la langue et les thèmes",
-    "checkedAt": "2026-12-24T11:30:18.146Z"
+    "checkedAt": "2026-12-25T11:33:32.669Z"
   },
   {
     "id": 54,
@@ -1058,7 +1058,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B08S72PJMT?tag=lebrunnathali-21",
     "addedAt": "2026-11-10",
     "description": "220 questions · Deux joueurs, dès 16 ans selon la fiche",
-    "checkedAt": "2026-12-24T11:30:18.146Z"
+    "checkedAt": "2026-12-25T11:33:32.669Z"
   },
   {
     "id": 55,
@@ -1114,40 +1114,6 @@ const PRODUCTS = [
   {
     "id": 58,
     "cat": "lingerie",
-    "name": "Femme Dentelle Ensemble de Lingerie Sexy Transparente 2 P...",
-    "sub": "Marque · PARUPRUP",
-    "price": "9,99 €",
-    "was": "",
-    "off": "",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#8b1d2c",
-    "asin": "B0FZTWH9W9",
-    "image": "https://m.media-amazon.com/images/I/419RdnKYOvL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0FZTWH9W9?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 59,
-    "cat": "lingerie",
-    "name": "ROSVAJFY Ensemble de Lingerie Sexy pour Femme en Dentelle...",
-    "sub": "Marque · ROSVAJFY",
-    "price": "11,99 €",
-    "was": "",
-    "off": "",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#8b1d2c",
-    "asin": "B0D7ZRXC5J",
-    "image": "https://m.media-amazon.com/images/I/417Whbn2Q+L._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0D7ZRXC5J?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 60,
-    "cat": "lingerie",
     "name": "Avidlove Ensemble de Lingerie pour Femme Dentelle 4 Pièce...",
     "sub": "Marque · Avidlove",
     "price": "24,99 €",
@@ -1163,7 +1129,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0D639Z3RZ?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 61,
+    "id": 59,
     "cat": "lingerie",
     "name": "Femme Dentelle Ensemble de Lingerie Sexy Transparente 2 P...",
     "sub": "Marque · PARUPRUP",
@@ -1180,11 +1146,11 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0FZTNPMFB?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 62,
+    "id": 60,
     "cat": "lingerie",
-    "name": "Avidlove Soutien-Gorge Balconnet à Armatures pour Femmes ...",
-    "sub": "Marque · Avidlove",
-    "price": "18,99 €",
+    "name": "Femme Dentelle Ensemble de Lingerie Sexy Transparente 2 P...",
+    "sub": "Marque · PARUPRUP",
+    "price": "9,99 €",
     "was": "",
     "off": "",
     "rating": 0,
@@ -1192,12 +1158,29 @@ const PRODUCTS = [
     "prime": false,
     "tag": "",
     "color": "#8b1d2c",
-    "asin": "B0FJWL1BJ5",
-    "image": "https://m.media-amazon.com/images/I/41y8GiT92xL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0FJWL1BJ5?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+    "asin": "B0FZTWH9W9",
+    "image": "https://m.media-amazon.com/images/I/419RdnKYOvL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0FZTWH9W9?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 63,
+    "id": 61,
+    "cat": "lingerie",
+    "name": "ROSVAJFY Ensemble de Lingerie Sexy pour Femme en Dentelle...",
+    "sub": "Marque · ROSVAJFY",
+    "price": "11,99 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#8b1d2c",
+    "asin": "B0D7ZRXC5J",
+    "image": "https://m.media-amazon.com/images/I/417Whbn2Q+L._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0D7ZRXC5J?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 62,
     "cat": "lingerie",
     "name": "Soutien-Gorge Balconnet en Maille Dentelle pour Femmes Pu...",
     "sub": "Marque · HLYLDL",
@@ -1214,7 +1197,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0D6MJ14Q4?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 64,
+    "id": 63,
     "cat": "lingerie",
     "name": "Avidlove Soutien-Gorge Balconnet à Armatures pour Femmes ...",
     "sub": "Marque · Avidlove",
@@ -1226,12 +1209,12 @@ const PRODUCTS = [
     "prime": false,
     "tag": "",
     "color": "#8b1d2c",
-    "asin": "B0FJWJNC78",
-    "image": "https://m.media-amazon.com/images/I/41mtqrk3WnL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0FJWJNC78?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+    "asin": "B0FJWL1BJ5",
+    "image": "https://m.media-amazon.com/images/I/41y8GiT92xL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0FJWL1BJ5?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 65,
+    "id": 64,
     "cat": "lingerie",
     "name": "Freebily Femmes Soutien-Gorge Bustier à Armatures Rembour...",
     "sub": "Marque · Freebily",
@@ -1248,7 +1231,41 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0DQVFWR7Q?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
+    "id": 65,
+    "cat": "lingerie",
+    "name": "Avidlove Soutien-Gorge Balconnet à Armatures pour Femmes ...",
+    "sub": "Marque · Avidlove",
+    "price": "18,99 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#8b1d2c",
+    "asin": "B0FJWJNC78",
+    "image": "https://m.media-amazon.com/images/I/41mtqrk3WnL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0FJWJNC78?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
     "id": 66,
+    "cat": "lingerie",
+    "name": "Cotonella, Soutien-Gorge Balconnet Vera avec Armatures | ...",
+    "sub": "Marque · Cotonella",
+    "price": "12,64 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#8b1d2c",
+    "asin": "B06W2JB673",
+    "image": "https://m.media-amazon.com/images/I/31FpEZXFtoL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B06W2JB673?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 67,
     "cat": "lingerie",
     "name": "Avidlove Soutien-Gorge Balconnet pour Femmes Dirndl Armat...",
     "sub": "Marque · Avidlove",
@@ -1263,23 +1280,6 @@ const PRODUCTS = [
     "asin": "B0FJWJJMJB",
     "image": "https://m.media-amazon.com/images/I/41NAs+IHUsL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0FJWJJMJB?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 67,
-    "cat": "lingerie",
-    "name": "Amazon Essentials Soutien-Gorge Balconnet en Dentelle Ext...",
-    "sub": "Marque · Amazon Essentials",
-    "price": "11,44 €",
-    "was": "",
-    "off": "",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#8b1d2c",
-    "asin": "B0F6CZCSLL",
-    "image": "https://m.media-amazon.com/images/I/414zbZ6GOBL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0F6CZCSLL?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
     "id": 68,
@@ -1335,23 +1335,6 @@ const PRODUCTS = [
   {
     "id": 71,
     "cat": "nuit",
-    "name": "Sopesil Nuisette Femme,Chemises de Nuit à Dentelle Col V,...",
-    "sub": "Marque · Sopesil",
-    "price": "9,34 €",
-    "was": "16,99 €",
-    "off": "-45%",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#3a2e1f",
-    "asin": "B0DQNQSFNN",
-    "image": "https://m.media-amazon.com/images/I/41U4YqK+DFL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0DQNQSFNN?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 72,
-    "cat": "nuit",
     "name": "Sopesil Nuisette Satin Femme Chemise de Nuit Soie Sling C...",
     "sub": "Marque · Sopesil",
     "price": "9,59 €",
@@ -1365,6 +1348,23 @@ const PRODUCTS = [
     "asin": "B0CCDXFKV5",
     "image": "https://m.media-amazon.com/images/I/313JeLZRzsL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0CCDXFKV5?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 72,
+    "cat": "nuit",
+    "name": "Sopesil Nuisette Femme,Chemises de Nuit à Dentelle Col V,...",
+    "sub": "Marque · Sopesil",
+    "price": "9,34 €",
+    "was": "16,99 €",
+    "off": "-45%",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#3a2e1f",
+    "asin": "B0DQNQSFNN",
+    "image": "https://m.media-amazon.com/images/I/41U4YqK+DFL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0DQNQSFNN?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
     "id": 73,
@@ -1454,19 +1454,19 @@ const PRODUCTS = [
   {
     "id": 78,
     "cat": "nuit",
-    "name": "BABEYOND Kimono Robe de Nuit Femme Robe de Chambre Longue...",
-    "sub": "Marque · BABEYOND",
-    "price": "36,99 €",
-    "was": "",
-    "off": "",
+    "name": "Sopesil Peignoir Satin Femme Robes Longues pour Femmes Ro...",
+    "sub": "Marque · Sopesil",
+    "price": "16,99 €",
+    "was": "19,99 €",
+    "off": "-15%",
     "rating": 0,
     "reviews": 0,
     "prime": false,
     "tag": "",
     "color": "#3a2e1f",
-    "asin": "B08C4VGJWH",
-    "image": "https://m.media-amazon.com/images/I/31Hpg-Zh+2L._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B08C4VGJWH?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+    "asin": "B0CSJR3C3Z",
+    "image": "https://m.media-amazon.com/images/I/41Lhk9V1iTL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0CSJR3C3Z?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
     "id": 79,
@@ -1488,23 +1488,6 @@ const PRODUCTS = [
   {
     "id": 80,
     "cat": "sensualite",
-    "name": "Godemichets Gode Vibro-masseur va et Vient, 20cm Gode Ven...",
-    "sub": "Marque · Cosyfun",
-    "price": "23,98 €",
-    "was": "",
-    "off": "",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#1a1a1a",
-    "asin": "B0FF9R919P",
-    "image": "https://m.media-amazon.com/images/I/41-5OkX47fL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0FF9R919P?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 81,
-    "cat": "sensualite",
     "name": "Unikrealer Rabbit Vibromasseurs Feminin Clitoridien Sexto...",
     "sub": "Marque · Unikrealer",
     "price": "23,99 €",
@@ -1518,6 +1501,23 @@ const PRODUCTS = [
     "asin": "B0F1CKJ5Q1",
     "image": "https://m.media-amazon.com/images/I/31N264dHuwL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0F1CKJ5Q1?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 81,
+    "cat": "sensualite",
+    "name": "Godemichets Gode Vibro-masseur va et Vient, 20cm Gode Ven...",
+    "sub": "Marque · Cosyfun",
+    "price": "23,98 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#1a1a1a",
+    "asin": "B0FF9R919P",
+    "image": "https://m.media-amazon.com/images/I/41-5OkX47fL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0FF9R919P?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
     "id": 82,
@@ -1539,23 +1539,6 @@ const PRODUCTS = [
   {
     "id": 83,
     "cat": "sensualite",
-    "name": "Godemichets Vibromasseurs femme Sex Toys - 22cm Gode réal...",
-    "sub": "Marque · Govirt",
-    "price": "19,99 €",
-    "was": "26,99 €",
-    "off": "-26%",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#1a1a1a",
-    "asin": "B0H6ZLL4S9",
-    "image": "https://m.media-amazon.com/images/I/413MwMNR+8L._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0H6ZLL4S9?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 84,
-    "cat": "sensualite",
     "name": "Gode Vibro-masseur Va et Vient Sex Toys,Vibromasseurs Fem...",
     "sub": "Marque · AZOI",
     "price": "26,99 €",
@@ -1571,7 +1554,41 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0H25265NG?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
+    "id": 84,
+    "cat": "sensualite",
+    "name": "Gode Vibro-masseur Va et Vient Sex Toys Femme - Godemiche...",
+    "sub": "Marque · Gethorny",
+    "price": "42,79 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#1a1a1a",
+    "asin": "B0H17TT6SV",
+    "image": "https://m.media-amazon.com/images/I/41YOMMVJsWL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0H17TT6SV?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
     "id": 85,
+    "cat": "sensualite",
+    "name": "Godemichets Vibromasseurs femme Sex Toys - 22cm Gode réal...",
+    "sub": "Marque · Govirt",
+    "price": "19,99 €",
+    "was": "26,99 €",
+    "off": "-26%",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#1a1a1a",
+    "asin": "B0H6ZLL4S9",
+    "image": "https://m.media-amazon.com/images/I/413MwMNR+8L._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0H6ZLL4S9?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 86,
     "cat": "sensualite",
     "name": "Lovehoney Vibromasseur Bullet Sex Toy Femme Appareil de m...",
     "sub": "Marque · Lovehoney",
@@ -1586,23 +1603,6 @@ const PRODUCTS = [
     "asin": "B0HK3YPW5H",
     "image": "https://m.media-amazon.com/images/I/41Zp4e-pT2L._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0HK3YPW5H?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 86,
-    "cat": "sensualite",
-    "name": "Vibromasseurs Feminin Vibrant à Double Embout Sex Toys, 1...",
-    "sub": "Marque · Cacuola",
-    "price": "20,99 €",
-    "was": "21,55 €",
-    "off": "",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#1a1a1a",
-    "asin": "B0FX1V94R9",
-    "image": "https://m.media-amazon.com/images/I/31A3yciRmbL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0FX1V94R9?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
     "id": 87,
@@ -1711,9 +1711,9 @@ const PRODUCTS = [
     "cat": "erotisme",
     "name": "Coople – Jeu de Couple – 55 Défis pour se retrouver à Deu...",
     "sub": "Marque · Coople",
-    "price": "19,99 €",
-    "was": "22,90 €",
-    "off": "-13%",
+    "price": "22,90 €",
+    "was": "",
+    "off": "",
     "rating": 0,
     "reviews": 0,
     "prime": false,
@@ -1725,23 +1725,6 @@ const PRODUCTS = [
   },
   {
     "id": 94,
-    "cat": "erotisme",
-    "name": "Dimoi Jeu de Couple 240 Cartes pour entamer des Conversat...",
-    "sub": "Marque · Tailemi",
-    "price": "15,99 €",
-    "was": "19,99 €",
-    "off": "-20%",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#3a1a26",
-    "asin": "B08DG3539L",
-    "image": "https://m.media-amazon.com/images/I/31DoDeZMcLL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B08DG3539L?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 95,
     "cat": "erotisme",
     "name": "Orgazmo – Jeu de couple coquin et sensuel pour adultes, d...",
     "sub": "Marque · Oh Happy Games",
@@ -1758,7 +1741,41 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0CHN9FRGB?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
+    "id": 95,
+    "cat": "erotisme",
+    "name": "Dimoi Jeu de Couple 240 Cartes pour entamer des Conversat...",
+    "sub": "Marque · Tailemi",
+    "price": "15,99 €",
+    "was": "19,99 €",
+    "off": "-20%",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#3a1a26",
+    "asin": "B08DG3539L",
+    "image": "https://m.media-amazon.com/images/I/31DoDeZMcLL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B08DG3539L?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
     "id": 96,
+    "cat": "erotisme",
+    "name": "Social Couple, jeu de couple de 110 questions, idée cadea...",
+    "sub": "Marque · SAVANA",
+    "price": "7,99 €",
+    "was": "15,99 €",
+    "off": "-50%",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#3a1a26",
+    "asin": "B08C42L658",
+    "image": "https://m.media-amazon.com/images/I/51HLraaP6bL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B08C42L658?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 97,
     "cat": "erotisme",
     "name": "DASIAUTOEM Jeu de Tour de Blocs Coquins 48 Pièces, Lust T...",
     "sub": "Marque · DASIAUTOEM",
@@ -1773,23 +1790,6 @@ const PRODUCTS = [
     "asin": "B0F7HMSXZS",
     "image": "https://m.media-amazon.com/images/I/51B-PcI8rHL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0F7HMSXZS?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 97,
-    "cat": "erotisme",
-    "name": "Action ou Vérité version Hot et Sexy: Le jeu coquin Actio...",
-    "sub": "Marque · Independently published",
-    "price": "8,99 €",
-    "was": "",
-    "off": "",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#3a1a26",
-    "asin": "B08J1Y6Y7C",
-    "image": "https://m.media-amazon.com/images/I/51YJW10D0BL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B08J1Y6Y7C?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
     "id": 98,
@@ -1811,6 +1811,23 @@ const PRODUCTS = [
   {
     "id": 99,
     "cat": "erotisme",
+    "name": "Action ou Vérité version Hot et Sexy: Le jeu coquin Actio...",
+    "sub": "Marque · Independently published",
+    "price": "8,99 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#3a1a26",
+    "asin": "B08J1Y6Y7C",
+    "image": "https://m.media-amazon.com/images/I/51YJW10D0BL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B08J1Y6Y7C?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 100,
+    "cat": "erotisme",
     "name": "SoKawaï - Pochette cadeau Défi Coquin | 10 cartes à gratt...",
     "sub": "Marque · SoKawaï",
     "price": "14,99 €",
@@ -1826,7 +1843,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0CP657MCS?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 100,
+    "id": 101,
     "cat": "soins",
     "name": "Lubido Gel Lubrifiant Intime Original à Base d'Eau Sans P...",
     "sub": "Marque · Lubido",
@@ -1843,7 +1860,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B00TU70ZFE?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 101,
+    "id": 102,
     "cat": "soins",
     "name": "MY LUBIE - Lubrifiant Naturel à Base d'Eau avec Calendula...",
     "sub": "Marque · My Lubie",
@@ -1858,23 +1875,6 @@ const PRODUCTS = [
     "asin": "B08W3FNPVD",
     "image": "https://m.media-amazon.com/images/I/317L97YgabL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B08W3FNPVD?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 102,
-    "cat": "soins",
-    "name": "Durex - Gel Lubrifiant 100% d'origine Naturelle – Extra S...",
-    "sub": "Marque · Durex",
-    "price": "9,26 €",
-    "was": "10,50 €",
-    "off": "-12%",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#c9a961",
-    "asin": "B07V221CV1",
-    "image": "https://m.media-amazon.com/images/I/41U6dPj1rML._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B07V221CV1?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
     "id": 103,
@@ -1896,6 +1896,40 @@ const PRODUCTS = [
   {
     "id": 104,
     "cat": "soins",
+    "name": "Durex - Gel Lubrifiant 100% d'origine Naturelle – Extra S...",
+    "sub": "Marque · Durex",
+    "price": "9,11 €",
+    "was": "10,50 €",
+    "off": "-13%",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#c9a961",
+    "asin": "B07V221CV1",
+    "image": "https://m.media-amazon.com/images/I/41U6dPj1rML._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B07V221CV1?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 105,
+    "cat": "soins",
+    "name": "Durex - Gel Lubrifiant 100% d'origine Naturel - Formule O...",
+    "sub": "Marque · Durex",
+    "price": "5,27 €",
+    "was": "5,44 €",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#c9a961",
+    "asin": "B01MPXU6P4",
+    "image": "https://m.media-amazon.com/images/I/41WkxSy7O5L._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B01MPXU6P4?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 106,
+    "cat": "soins",
     "name": "Durex - Gel Lubrifiant 100% d'origine Naturelle - 100ml",
     "sub": "Marque · Durex",
     "price": "7,36 €",
@@ -1911,24 +1945,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B01N5UYVL2?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 105,
-    "cat": "soins",
-    "name": "Durex - Gel Lubrifiant 100% d'origine Naturel - Formule O...",
-    "sub": "Marque · Durex",
-    "price": "4,98 €",
-    "was": "5,44 €",
-    "off": "-8%",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#c9a961",
-    "asin": "B01MPXU6P4",
-    "image": "https://m.media-amazon.com/images/I/41WkxSy7O5L._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B01MPXU6P4?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 106,
+    "id": 107,
     "cat": "soins",
     "name": "MY LUBIE - Lubrifiant Naturel à Base d'Eau Riche avec Alo...",
     "sub": "Marque · My Lubie",
@@ -1945,7 +1962,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0D7PYG28R?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 107,
+    "id": 108,
     "cat": "soins",
     "name": "Corine de Farme Lubrifiant Intime Hydratant Aloe Vera 75m...",
     "sub": "Marque · Corine de Farme",
@@ -1962,7 +1979,41 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0DYV7CT66?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 108,
+    "id": 109,
+    "cat": "soins",
+    "name": "Huile de Massage Monoï, Relaxante et Aphrodisiaque, Hydra...",
+    "sub": "Marque · bleu & marine Bretania",
+    "price": "15,28 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#c9a961",
+    "asin": "B01LBK1VIW",
+    "image": "https://m.media-amazon.com/images/I/41AfEk+-m3L._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B01LBK1VIW?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 110,
+    "cat": "soins",
+    "name": "Coffret de massage avec huile de massage au gingembre, hu...",
+    "sub": "Marque · RIHAKO",
+    "price": "19,99 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#c9a961",
+    "asin": "B0DWSD8YVK",
+    "image": "https://m.media-amazon.com/images/I/51AMIm1p3HL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0DWSD8YVK?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 111,
     "cat": "soins",
     "name": "Yum'Lube - Huile de Massage Comestible Érotique Passion -...",
     "sub": "Marque · Yum'Lube",
@@ -1979,24 +2030,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0D95ZLK85?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 109,
-    "cat": "soins",
-    "name": "Huile de Massage Monoï, Relaxante et Aphrodisiaque, Hydra...",
-    "sub": "Marque · bleu & marine Bretania",
-    "price": "15,59 €",
-    "was": "",
-    "off": "",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#c9a961",
-    "asin": "B01LBK1VIW",
-    "image": "https://m.media-amazon.com/images/I/41AfEk+-m3L._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B01LBK1VIW?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 110,
+    "id": 112,
     "cat": "cadeaux",
     "name": "Calendrier de l'Avent 12 jours pour femme, coffret cadeau...",
     "sub": "Marque · Generic",
@@ -2011,40 +2045,6 @@ const PRODUCTS = [
     "asin": "B0HPGGN3DC",
     "image": "https://m.media-amazon.com/images/I/51dsJ0MQGFL._SL500_.jpg",
     "url": "https://www.amazon.fr/dp/B0HPGGN3DC?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 111,
-    "cat": "cadeaux",
-    "name": "NYX Professional Makeup Coffret Bling The Halls Lid Linge...",
-    "sub": "Marque · NYX PROFESSIONAL MAKEUP",
-    "price": "35,95 €",
-    "was": "",
-    "off": "",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#5b1a26",
-    "asin": "B0HLG44SFF",
-    "image": "https://m.media-amazon.com/images/I/41jgNYdlOxL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0HLG44SFF?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
-  },
-  {
-    "id": 112,
-    "cat": "cadeaux",
-    "name": "Tanga Calendrier de l'Avent 2026 - Ensemble de sous-vêtem...",
-    "sub": "Marque · Generic",
-    "price": "43,99 €",
-    "was": "",
-    "off": "",
-    "rating": 0,
-    "reviews": 0,
-    "prime": false,
-    "tag": "",
-    "color": "#5b1a26",
-    "asin": "B0HR5R8W4M",
-    "image": "https://m.media-amazon.com/images/I/41giQQfnCgL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0HR5R8W4M?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
     "id": 113,
@@ -2066,6 +2066,40 @@ const PRODUCTS = [
   {
     "id": 114,
     "cat": "cadeaux",
+    "name": "NYX Professional Makeup Coffret Bling The Halls Lid Linge...",
+    "sub": "Marque · NYX PROFESSIONAL MAKEUP",
+    "price": "35,95 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#5b1a26",
+    "asin": "B0HLG44SFF",
+    "image": "https://m.media-amazon.com/images/I/41jgNYdlOxL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0HLG44SFF?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 115,
+    "cat": "cadeaux",
+    "name": "Tanga Calendrier de l'Avent 2026 - Ensemble de sous-vêtem...",
+    "sub": "Marque · Generic",
+    "price": "43,99 €",
+    "was": "",
+    "off": "",
+    "rating": 0,
+    "reviews": 0,
+    "prime": false,
+    "tag": "",
+    "color": "#5b1a26",
+    "asin": "B0HR5R8W4M",
+    "image": "https://m.media-amazon.com/images/I/41giQQfnCgL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0HR5R8W4M?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+  },
+  {
+    "id": 116,
+    "cat": "cadeaux",
     "name": "Calendrier de l'Avent Lingerie Noël 2026, 24 culottes en ...",
     "sub": "Marque · Sizoer",
     "price": "68,99 €",
@@ -2081,7 +2115,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0HQZJK8VY?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 115,
+    "id": 117,
     "cat": "cadeaux",
     "name": "Calendrier de l' 2026 Culottes Femme, Coffret Surprise fe...",
     "sub": "Marque · Générique",
@@ -2098,7 +2132,7 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0HTK25Z7V?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 116,
+    "id": 118,
     "cat": "cadeaux",
     "name": "Calendrier de l'Avent Lingerie Noël 2026, 12 culottes en ...",
     "sub": "Marque · Sizoer",
@@ -2115,11 +2149,11 @@ const PRODUCTS = [
     "url": "https://www.amazon.fr/dp/B0HR14DD8J?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 117,
+    "id": 119,
     "cat": "cadeaux",
-    "name": "TAHJOS Ensemble Lingerie Taille XXL pour Femmes Curvy – B...",
-    "sub": "Marque · TAHJOS",
-    "price": "11,79 €",
+    "name": "Calendrier de l'Avent 2026 Culottes Femme, 24 Strings fes...",
+    "sub": "Marque · Générique",
+    "price": "55,98 €",
     "was": "",
     "off": "",
     "rating": 0,
@@ -2127,12 +2161,12 @@ const PRODUCTS = [
     "prime": false,
     "tag": "",
     "color": "#5b1a26",
-    "asin": "B0H53945FQ",
-    "image": "https://m.media-amazon.com/images/I/414297wlfoL._SL500_.jpg",
-    "url": "https://www.amazon.fr/dp/B0H53945FQ?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
+    "asin": "B0HT2KFNK1",
+    "image": "https://m.media-amazon.com/images/I/41sn3MGqIxL._SL500_.jpg",
+    "url": "https://www.amazon.fr/dp/B0HT2KFNK1?tag=lebrunnathali-21&linkCode=osi&th=1&psc=1"
   },
   {
-    "id": 118,
+    "id": 120,
     "cat": "cadeaux",
     "name": "Coffret Massages Amoureux - nouvelle édition",
     "sub": "Marque · Hugo Image",
@@ -2165,7 +2199,7 @@ const EDITORIAL = {
 };
 
 const STATS = [
-  { num:'118', label:'produits sélectionnés' },
+  { num:'120', label:'produits sélectionnés' },
   { num:'6', label:'territoires' },
   { num:'30', label:'références de la nouvelle sélection' },
   { num:'100%', label:'liens affiliés signalés' },
